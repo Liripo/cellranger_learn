@@ -1,0 +1,26 @@
+[project]
+name = "cellranger_learn"
+version = "0.1.0"
+description = "用于 cellranger 学习，便于环境搭建"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "altair>=6.0.0",
+    "anndata>=0.11.4",
+    "h5py>=3.15.1",
+    "lz4>=4.4.5",
+    "martian>=2.1",
+    "numexpr>=2.14.1",
+    "plotly>=6.5.2",
+    "scanpy>=1.11.5",
+    "tables>=3.10.1",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple"
+default = true

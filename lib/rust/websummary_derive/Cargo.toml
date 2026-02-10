@@ -1,0 +1,24 @@
+[dependencies]
+[dependencies.proc-macro2]
+workspace = true
+
+[dependencies.quote]
+workspace = true
+
+[dependencies.syn]
+features = ['full']
+workspace = true
+
+[lib]
+proc-macro = true
+test = false
+
+[lints]
+workspace = true
+
+[package]
+authors = ['10x Genomics']
+edition = '2024'
+name = 'websummary_derive'
+publish = false
+version = '0.1.0'

@@ -1,0 +1,14 @@
+[net]
+git-fetch-with-cli = true
+
+[target.'cfg(target_os="linux")']
+rustflags = [
+  "-Cforce-frame-pointers=yes",
+  "-Ctarget-feature=+sse3,+ssse3,+sse4.1,+sse4.2,+popcnt",
+]
+
+[target.'cfg(target_os="macos")']
+rustflags = [
+  "-Clink-arg=-undefined",
+  "-Clink-arg=dynamic_lookup",
+]
