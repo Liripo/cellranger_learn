@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Build
+target/
+lib/rust/target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/

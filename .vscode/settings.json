@@ -1,0 +1,21 @@
+{
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/lib/python",
+        "${workspaceFolder}/mro/rna"
+    ],
+    "python.analysis.typeCheckingMode": "basic",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": false,
+    "python.linting.flake8Enabled": true,
+    "python.formatting.provider": "black",
+    "jupyter.jupyterServerType": "local",
+    "jupyter.alwaysTrustNotebooks": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true
+    },
+    "terminal.integrated.env.linux": {
+        "PYTHONPATH": "${workspaceFolder}/lib/python:${env:PYTHONPATH}"
+    },
+}

@@ -6,14 +6,7 @@ dist/
 wheels/
 *.egg-info
 
-.snakemake/
-.nextflow*
-.nextflow/
-
-src/cell_sketcher/*.so
-src/cell_sketcher/*.c
 # venv
 .venv
 
-#
-test_build.spec
+cellranger_vdj_outdir

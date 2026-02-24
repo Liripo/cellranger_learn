@@ -279,7 +279,7 @@ wheels = [
 ]
 
 [[package]]
-name = "cellranger-python"
+name = "cellranger-learn"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
@@ -291,6 +291,7 @@ dependencies = [
     { name = "martian" },
     { name = "numexpr" },
     { name = "plotly" },
+    { name = "pyfaidx" },
     { name = "scanpy", version = "1.11.5", source = { registry = "https://mirrors.aliyun.com/pypi/simple" }, marker = "python_full_version < '3.12'" },
     { name = "scanpy", version = "1.12", source = { registry = "https://mirrors.aliyun.com/pypi/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "tables", version = "3.10.1", source = { registry = "https://mirrors.aliyun.com/pypi/simple" }, marker = "python_full_version < '3.11'" },
@@ -311,6 +312,7 @@ requires-dist = [
     { name = "martian", specifier = ">=2.1" },
     { name = "numexpr", specifier = ">=2.14.1" },
     { name = "plotly", specifier = ">=6.5.2" },
+    { name = "pyfaidx", specifier = ">=0.9.0.3" },
     { name = "scanpy", specifier = ">=1.11.5" },
     { name = "tables", specifier = ">=3.10.1" },
 ]
@@ -2582,6 +2584,18 @@ source = { registry = "https://mirrors.aliyun.com/pypi/simple" }
 sdist = { url = "https://mirrors.aliyun.com/pypi/packages/1b/7d/92392ff7815c21062bea51aa7b87d45576f649f16458d78b7cf94b9ab2e6/pycparser-3.0.tar.gz", hash = "sha256:600f49d217304a5902ac3c37e1281c9fe94e4d0489de643a9504c5cdfdfc6b29" }
 wheels = [
     { url = "https://mirrors.aliyun.com/pypi/packages/0c/c3/44f3fbbfa403ea2a7c779186dc20772604442dde72947e7d01069cbe98e3/pycparser-3.0-py3-none-any.whl", hash = "sha256:b727414169a36b7d524c1c3e31839a521725078d7b2ff038656844266160a992" },
+]
+
+[[package]]
+name = "pyfaidx"
+version = "0.9.0.3"
+source = { registry = "https://mirrors.aliyun.com/pypi/simple" }
+dependencies = [
+    { name = "packaging" },
+]
+sdist = { url = "https://mirrors.aliyun.com/pypi/packages/8f/44/070fd3b8e7042d03c3e800f25e44ed3d95fb31a3297d784588c03f238c1a/pyfaidx-0.9.0.3.tar.gz", hash = "sha256:648b4b28d98dcb06f9a62d88a956ebb998297f4bd2f04e05609d935a2c314a79" }
+wheels = [
+    { url = "https://mirrors.aliyun.com/pypi/packages/ce/0b/fadfd7d0088efa3ba0cdcdbb51d093e18d3700f6f88634aa8387106394a4/pyfaidx-0.9.0.3-py3-none-any.whl", hash = "sha256:e494edffd644dbfa141ec63196c274cbb1f029acfc5977108c4fe51fdf5dc3ae" },
 ]
 
 [[package]]

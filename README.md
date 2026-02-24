@@ -1,5 +1,7 @@
 ## 此仓库用于学习 cellranger 源码
-> 备注： 源码为 cellranger v10.0.0 的，但是 python 环境采用的 cellranger 9.0.1 的环境构建。
+> 备注： 源码为 cellranger v10.0.0 的，但是 python 的 so 文件拷贝自 cellranger 9.0.1。
+> so 文件：`find lib/python -name "*.so"`，如果 so 文件出问题，可以在 cellranger 编译好的软件目录中进行查找替换。 
+
 ### 调试 cellranger python 代码
 
 准备 python 环境，使用 uv 构建，uv 安装：https://docs.astral.sh/uv/getting-started/installation/。
@@ -32,3 +34,8 @@ cellranger count --id=nsclc_count \
 
 cellranger 输出目录 `SC_RNA_COUNTER_CS` 可以找到所需的输入文件。
 
+### VDJ 整体流程调试
+
+运行 vdj 流程时，设置 `export MROFLAGS="--vdrmode=disable"`
+
+然后参考 `[debug_vdj.py](debug_vdj.py)` 文件进行调试。
